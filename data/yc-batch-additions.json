@@ -3,7 +3,7 @@
   "source": "https://yc-oss.github.io/api/changes/",
   "windowDays": 90,
   "maxEntries": 400,
-  "firstDate": "2026-08-31",
+  "firstDate": "2026-09-01",
   "lastDate": "2026-11-28",
   "days": [
     {"date":"2026-11-28","added":0,"removed":1,"updated":25,"total":6408},
@@ -93,8 +93,7 @@
     {"date":"2026-09-04","added":1,"removed":1,"updated":31,"total":6200},
     {"date":"2026-09-03","added":0,"removed":1,"updated":40,"total":6200},
     {"date":"2026-09-02","added":2,"removed":1,"updated":49,"total":6201},
-    {"date":"2026-09-01","added":4,"removed":0,"updated":29,"total":6200},
-    {"date":"2026-08-31","added":1,"removed":0,"updated":44,"total":6196}
+    {"date":"2026-09-01","added":4,"removed":0,"updated":29,"total":6200}
   ],
   "companies": [
     {"id":31431,"name":"Ergodex AI","slug":"ergodex-ai","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Full-stack AI-native Agentic chip design","industry":"B2B","location":"San Francisco, CA, USA","teamSize":12,"status":"Active","website":"https://ergodex.ai","logo":"https://bookface-images.s3.amazonaws.com/small_logos/b3c3fc64440954c1c05cd9050d0d1cfd66dcf6bb.png","url":"https://www.ycombinator.com/companies/ergodex-ai","addedOn":"2026-11-26"},
@@ -338,7 +337,6 @@
     {"id":35261,"name":"Asakana","slug":"asakana","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"AI order entry for food distributors: emails and texts to ERP","industry":"Consumer","location":"San Francisco, CA, USA","teamSize":0,"status":"Active","website":"https://www.asakana.co/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/582ebf9f01453d95f2c02b9bac341aff365af875.png","url":"https://www.ycombinator.com/companies/asakana","addedOn":"2026-09-01"},
     {"id":34928,"name":"Ascii","slug":"ascii","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"The best cloud VMs for billions of agents","industry":"B2B","location":"Remote","teamSize":3,"status":"Active","website":"https://box.ascii.dev","logo":"https://bookface-images.s3.amazonaws.com/small_logos/7ab4963f9bacc76a0a31b94f8773cad5138d2dc3.png","url":"https://www.ycombinator.com/companies/ascii","addedOn":"2026-09-01"},
     {"id":30923,"name":"Frontier Computing","slug":"frontier-computing","batch":"Summer 2026","batchKey":"summer-2026","oneLiner":"Frontier grows scalable biological brains as an ML training substrate","industry":"Industrials","location":"London, England, United Kingdom","teamSize":1,"status":"Active","website":"https://frontier.site","logo":"https://bookface-images.s3.amazonaws.com/small_logos/a10237e5548f0937c67885cb916abadcaa74cc08.png","url":"https://www.ycombinator.com/companies/frontier-computing","addedOn":"2026-09-01"},
-    {"id":38061,"name":"Maritime","slug":"maritime","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"The managed cloud for AI agents.","industry":"B2B","location":"San Francisco, CA, USA","teamSize":3,"status":"Active","website":"https://maritime.sh/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/d8ff801ef7e9094077a292c8bed3e86ce7e01f00.png","url":"https://www.ycombinator.com/companies/maritime","addedOn":"2026-09-01"},
-    {"id":35257,"name":"Nodus","slug":"nodus","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Intelligent execution layer for AI workloads","industry":"B2B","location":"","teamSize":2,"status":"Active","website":"https://nodus-swart.vercel.app/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/cf5d37476e8f7b170957ddb85fd0254d52fa2634.png","url":"https://www.ycombinator.com/companies/nodus","addedOn":"2026-08-31"}
+    {"id":38061,"name":"Maritime","slug":"maritime","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"The managed cloud for AI agents.","industry":"B2B","location":"San Francisco, CA, USA","teamSize":3,"status":"Active","website":"https://maritime.sh/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/d8ff801ef7e9094077a292c8bed3e86ce7e01f00.png","url":"https://www.ycombinator.com/companies/maritime","addedOn":"2026-09-01"}
   ]
 }
