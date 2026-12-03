@@ -3,9 +3,10 @@
   "source": "https://yc-oss.github.io/api/changes/",
   "windowDays": 90,
   "maxEntries": 400,
-  "firstDate": "2026-09-03",
-  "lastDate": "2026-11-30",
+  "firstDate": "2026-09-04",
+  "lastDate": "2026-12-02",
   "days": [
+    {"date":"2026-12-02","added":5,"removed":0,"updated":90,"total":6413},
     {"date":"2026-11-30","added":1,"removed":0,"updated":92,"total":6409},
     {"date":"2026-11-28","added":0,"removed":1,"updated":25,"total":6408},
     {"date":"2026-11-27","added":0,"removed":0,"updated":30,"total":6409},
@@ -91,10 +92,14 @@
     {"date":"2026-09-07","added":0,"removed":0,"updated":92,"total":6203},
     {"date":"2026-09-06","added":1,"removed":0,"updated":36,"total":6203},
     {"date":"2026-09-05","added":2,"removed":0,"updated":42,"total":6202},
-    {"date":"2026-09-04","added":1,"removed":1,"updated":31,"total":6200},
-    {"date":"2026-09-03","added":0,"removed":1,"updated":40,"total":6200}
+    {"date":"2026-09-04","added":1,"removed":1,"updated":31,"total":6200}
   ],
   "companies": [
+    {"id":41988,"name":"AgentWeb","slug":"agentweb","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"we build reliable web infrastructure for agents","industry":"B2B","location":"London, England, United Kingdom","teamSize":4,"status":"Active","website":"https://www.agentweb.us","logo":"https://bookface-images.s3.amazonaws.com/small_logos/310af8be6716bda42d3990b8a4fb00b6a0980776.png","url":"https://www.ycombinator.com/companies/agentweb","addedOn":"2026-12-02"},
+    {"id":45321,"name":"Infinilearn","slug":"infinilearn","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Infinilearn is a math RPG for 3rd–9th graders.","industry":"Education","location":"","teamSize":0,"status":"Active","website":"http://infinilearn.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/4f9331150b8206555535a1875c17997c7aa263e0.png","url":"https://www.ycombinator.com/companies/infinilearn","addedOn":"2026-12-02"},
+    {"id":44298,"name":"Melso","slug":"melso","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Self-driving accounting, tax and payroll","industry":"B2B","location":"Barcelona, CT, Spain","teamSize":4,"status":"Active","website":"https://melso.ai","logo":"https://bookface-images.s3.amazonaws.com/small_logos/ee971eac37a744152701b4b98a5626a12b21f6ce.png","url":"https://www.ycombinator.com/companies/melso","addedOn":"2026-12-02"},
+    {"id":37764,"name":"Nutation Research","slug":"nutation-research","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Embodied super-intelligence that learns and behaves like humans","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://www.nutationresearch.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/d694ccd888effd63235cc367d907ba4af470439f.png","url":"https://www.ycombinator.com/companies/nutation-research","addedOn":"2026-12-02"},
+    {"id":41897,"name":"ProtoFlow AI","slug":"protoflow-ai","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"AI Native PCB Design. From prompt to verifiable output.","industry":"B2B","location":"Austin, TX, USA","teamSize":2,"status":"Active","website":"https://www.protoflow.ai/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/f05b88139b789b702bea74be6054ad58ed19a9cf.png","url":"https://www.ycombinator.com/companies/protoflow-ai","addedOn":"2026-12-02"},
     {"id":42090,"name":"Clusy Inc.","slug":"clusy-inc","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Portable, stateful compute for AI training","industry":"B2B","location":"San Francisco, CA, USA","teamSize":0,"status":"Active","website":"https://www.clusy.io/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/edd763b3a7e172669dee673592d69a7970529103.png","url":"https://www.ycombinator.com/companies/clusy-inc","addedOn":"2026-11-30"},
     {"id":31431,"name":"Ergodex AI","slug":"ergodex-ai","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Full-stack AI-native Agentic chip design","industry":"B2B","location":"San Francisco, CA, USA","teamSize":12,"status":"Active","website":"https://ergodex.ai","logo":"https://bookface-images.s3.amazonaws.com/small_logos/b3c3fc64440954c1c05cd9050d0d1cfd66dcf6bb.png","url":"https://www.ycombinator.com/companies/ergodex-ai","addedOn":"2026-11-26"},
     {"id":41892,"name":"SPITA Labs","slug":"spita-labs","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Reconfigurable electronics for robotics teams","industry":"Industrials","location":"","teamSize":0,"status":"Active","website":"https://www.spitalabs.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/8e1fb21e94af0645c32fa04bbb172e92cb6da03f.png","url":"https://www.ycombinator.com/companies/spita-labs","addedOn":"2026-11-24"},
