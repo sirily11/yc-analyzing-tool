@@ -3,9 +3,11 @@
   "source": "https://yc-oss.github.io/api/changes/",
   "windowDays": 90,
   "maxEntries": 400,
-  "firstDate": "2026-09-08",
-  "lastDate": "2026-12-06",
+  "firstDate": "2026-09-10",
+  "lastDate": "2026-12-08",
   "days": [
+    {"date":"2026-12-08","added":1,"removed":1,"updated":70,"total":6413},
+    {"date":"2026-12-07","added":0,"removed":1,"updated":25,"total":6413},
     {"date":"2026-12-06","added":0,"removed":1,"updated":22,"total":6414},
     {"date":"2026-12-05","added":0,"removed":0,"updated":25,"total":6415},
     {"date":"2026-12-04","added":2,"removed":0,"updated":64,"total":6415},
@@ -89,11 +91,10 @@
     {"date":"2026-09-13","added":2,"removed":0,"updated":11,"total":6216},
     {"date":"2026-09-12","added":2,"removed":0,"updated":52,"total":6214},
     {"date":"2026-09-11","added":3,"removed":0,"updated":63,"total":6212},
-    {"date":"2026-09-10","added":5,"removed":0,"updated":50,"total":6209},
-    {"date":"2026-09-09","added":2,"removed":2,"updated":61,"total":6204},
-    {"date":"2026-09-08","added":2,"removed":1,"updated":56,"total":6204}
+    {"date":"2026-09-10","added":5,"removed":0,"updated":50,"total":6209}
   ],
   "companies": [
+    {"id":44563,"name":"Jog","slug":"jog","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Jog is a faster, cheaper, and more reliable way to run CI","industry":"B2B","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://usejog.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/05e03cbffbbc1ccb7c2c0043db69175044eede1e.png","url":"https://www.ycombinator.com/companies/jog","addedOn":"2026-12-08"},
     {"id":35391,"name":"Mogura","slug":"mogura","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Get your product discovered and chosen by AI agents","industry":"B2B","location":"San Francisco, CA, USA","teamSize":0,"status":"Active","website":"https://mogura.ai/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/5b46db3a8d47cd2db188b49d8ece7776e39c30a1.png","url":"https://www.ycombinator.com/companies/mogura","addedOn":"2026-12-04"},
     {"id":858,"name":"Posthaven","slug":"posthaven","batch":"Winter 2013","batchKey":"winter-2013","oneLiner":"Blog site.","industry":"Consumer","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"http://posthaven.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/dadfd893cb8a2bb5204d99ca26213f9c31bc5378.png","url":"https://www.ycombinator.com/companies/posthaven","addedOn":"2026-12-04"},
     {"id":41988,"name":"AgentWeb","slug":"agentweb","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"we build reliable web infrastructure for agents","industry":"B2B","location":"London, England, United Kingdom","teamSize":4,"status":"Active","website":"https://www.agentweb.us","logo":"https://bookface-images.s3.amazonaws.com/small_logos/310af8be6716bda42d3990b8a4fb00b6a0980776.png","url":"https://www.ycombinator.com/companies/agentweb","addedOn":"2026-12-02"},
@@ -329,10 +330,6 @@
     {"id":37273,"name":"Frontrunner","slug":"frontrunner","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Cursor for GTM","industry":"B2B","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://usefr.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/a9d85abe63d98ee4de2bf8d852d5f9cf4ad82e21.png","url":"https://www.ycombinator.com/companies/frontrunner","addedOn":"2026-09-10"},
     {"id":35454,"name":"Shepherd Robotics","slug":"shepherd-robotics","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Robots for high skilled labor powering AI infrastructure","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":3,"status":"Active","website":"https://shepherdrobotics.ai/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/aeedcbe594abc3d35bb21642c507ec105a0f502a.png","url":"https://www.ycombinator.com/companies/shepherd-robotics","addedOn":"2026-09-10"},
     {"id":36777,"name":"Sona8","slug":"sona8","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Voice agents that talk to employees enabling transformations","industry":"B2B","location":"San Francisco, CA, USA","teamSize":4,"status":"Active","website":"https://sona8.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/bbb7f2bc6b3848168f970a704b24b37c2b125f25.png","url":"https://www.ycombinator.com/companies/sona8","addedOn":"2026-09-10"},
-    {"id":37566,"name":"The Agentic Data Co.","slug":"the-agentic-data-co","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Training Data For Speech Models.","industry":"B2B","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://theagenticdatacompany.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/72ebbcacfd48c52bf6fc298c17ddf035a00bbc08.png","url":"https://www.ycombinator.com/companies/the-agentic-data-co","addedOn":"2026-09-10"},
-    {"id":35521,"name":"ORO AI","slug":"oro-ai","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Continuously improving evals for agentic commerce","industry":"B2B","location":"Vancouver, BC, Canada","teamSize":2,"status":"Active","website":"https://www.oroagents.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/b66a9717c54294ba9f6e296bb8c04f9c3da74d27.png","url":"https://www.ycombinator.com/companies/oro-ai","addedOn":"2026-09-09"},
-    {"id":35652,"name":"SuperRadiant","slug":"superradiant","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Embodied Scientific Intelligence","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":3,"status":"Active","website":"https://superradiant.co","logo":"https://bookface-images.s3.amazonaws.com/small_logos/15a7e2a5caa04595d7620cd8161f3b2cffd00a51.png","url":"https://www.ycombinator.com/companies/superradiant","addedOn":"2026-09-09"},
-    {"id":35883,"name":"Halmos Labs","slug":"halmos-labs","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Maximum information per experiment, minimum experiments per conclusion","industry":"Healthcare","location":"Lund, Skåne County, Sweden","teamSize":3,"status":"Active","website":"https://halmoslabs.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/093fdc6d2122e7140cab391f450941fd3922b145.png","url":"https://www.ycombinator.com/companies/halmos-labs","addedOn":"2026-09-08"},
-    {"id":36086,"name":"Hesper AI","slug":"hesper-ai","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"AI Claims Investigator for Insurance","industry":"Fintech","location":"New York City, NY, USA","teamSize":2,"status":"Active","website":"https://gethesperai.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/22aa0e43c8572c7233989f7b9c4d18841280c577.png","url":"https://www.ycombinator.com/companies/hesper-ai","addedOn":"2026-09-08"}
+    {"id":37566,"name":"The Agentic Data Co.","slug":"the-agentic-data-co","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Training Data For Speech Models.","industry":"B2B","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://theagenticdatacompany.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/72ebbcacfd48c52bf6fc298c17ddf035a00bbc08.png","url":"https://www.ycombinator.com/companies/the-agentic-data-co","addedOn":"2026-09-10"}
   ]
 }
