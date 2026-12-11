@@ -3,9 +3,10 @@
   "source": "https://yc-oss.github.io/api/changes/",
   "windowDays": 90,
   "maxEntries": 400,
-  "firstDate": "2026-09-11",
-  "lastDate": "2026-12-09",
+  "firstDate": "2026-09-12",
+  "lastDate": "2026-12-10",
   "days": [
+    {"date":"2026-12-10","added":2,"removed":1,"updated":49,"total":6415},
     {"date":"2026-12-09","added":2,"removed":1,"updated":75,"total":6414},
     {"date":"2026-12-08","added":1,"removed":1,"updated":70,"total":6413},
     {"date":"2026-12-07","added":0,"removed":1,"updated":25,"total":6413},
@@ -90,10 +91,11 @@
     {"date":"2026-09-15","added":5,"removed":0,"updated":39,"total":6220},
     {"date":"2026-09-14","added":0,"removed":1,"updated":29,"total":6215},
     {"date":"2026-09-13","added":2,"removed":0,"updated":11,"total":6216},
-    {"date":"2026-09-12","added":2,"removed":0,"updated":52,"total":6214},
-    {"date":"2026-09-11","added":3,"removed":0,"updated":63,"total":6212}
+    {"date":"2026-09-12","added":2,"removed":0,"updated":52,"total":6214}
   ],
   "companies": [
+    {"id":30803,"name":"sotto","slug":"sotto","batch":"Summer 2025","batchKey":"summer-2025","oneLiner":"A ring you whisper to. It types wherever your cursor is.","industry":"Consumer","location":"Shenzhen, Guangdong, China","teamSize":1,"status":"Active","website":"https://sottoring.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/bf528c0d9a195215a8a1af2433c51f6e80c5b81f.png","url":"https://www.ycombinator.com/companies/sotto","addedOn":"2026-12-10"},
+    {"id":30280,"name":"Valkai","slug":"valkai","batch":"Winter 2025","batchKey":"winter-2025","oneLiner":"Valkai is an AI-powered workspace designed for life sciences teams","industry":"Healthcare","location":"New York City, NY, USA","teamSize":17,"status":"Active","website":"https://www.valkai.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/121062e55a8bde25b1939ebfcb44d123ec566fa5.png","url":"https://www.ycombinator.com/companies/valkai","addedOn":"2026-12-10"},
     {"id":33507,"name":"Sisyphus Labs","slug":"sisyphus-labs","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Dori, the super-agent that works like you","industry":"B2B","location":"Seoul, Seoul, South Korea","teamSize":1,"status":"Active","website":"https://sisyphuslabs.ai","logo":"https://bookface-images.s3.amazonaws.com/small_logos/29d898ded39cb627b002cd47aca595680de5c4e4.png","url":"https://www.ycombinator.com/companies/sisyphus-labs","addedOn":"2026-12-09"},
     {"id":31526,"name":"Uno Wallet","slug":"uno-wallet","batch":"Spring 2026","batchKey":"spring-2026","oneLiner":"The AI mobile wallet that replaces Apple Pay","industry":"Fintech","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://myunowallet.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/c2393bf402ae2e425fc41cb7f78facb4b67fa9d5.png","url":"https://www.ycombinator.com/companies/uno-wallet","addedOn":"2026-12-09"},
     {"id":44563,"name":"Jog","slug":"jog","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Jog is a faster, cheaper, and more reliable way to run CI","industry":"B2B","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://usejog.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/05e03cbffbbc1ccb7c2c0043db69175044eede1e.png","url":"https://www.ycombinator.com/companies/jog","addedOn":"2026-12-08"},
@@ -324,9 +326,6 @@
     {"id":34895,"name":"Sigma","slug":"sigma-2","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"AI Operating System for Mergers & Acquisitions","industry":"B2B","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":null,"logo":"https://bookface-images.s3.amazonaws.com/small_logos/0281f5236edcd7fb1960cb57da29592acd65e490.png","url":"https://www.ycombinator.com/companies/sigma-2","addedOn":"2026-09-13"},
     {"id":37105,"name":"Tilion","slug":"tilion","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Super fast, unblockable browser infra for agents","industry":"B2B","location":"San Francisco, CA, USA","teamSize":4,"status":"Active","website":"https://tilion.dev","logo":"https://bookface-images.s3.amazonaws.com/small_logos/119cb04a763e823c00332f94249a1f95dc277724.png","url":"https://www.ycombinator.com/companies/tilion","addedOn":"2026-09-13"},
     {"id":35224,"name":"Micora","slug":"micora","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Solar farm in a box built anywhere in days","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://micora.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/7fc1316658ceceb944d2c372912cac6b6db9e5ec.png","url":"https://www.ycombinator.com/companies/micora","addedOn":"2026-09-12"},
-    {"id":36411,"name":"Vyra","slug":"vyra","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Autonomous video editing for non-editors. Instead of making users…","industry":"Consumer","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://usevyra.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/7ad073b0df3558383dd73b1125d5e326d63c3e12.png","url":"https://www.ycombinator.com/companies/vyra","addedOn":"2026-09-12"},
-    {"id":38127,"name":"DeepMark","slug":"deepmark","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"A live watermark inside AI voice that survives phone calls","industry":"B2B","location":"San Francisco, CA, USA","teamSize":5,"status":"Active","website":"https://www.deepmark.me","logo":"https://bookface-images.s3.amazonaws.com/small_logos/c443c87dd89559f3656ebd3f92b941ded93ff4dd.png","url":"https://www.ycombinator.com/companies/deepmark","addedOn":"2026-09-11"},
-    {"id":35455,"name":"Deploy","slug":"deploy","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"The generalist robot deployment company.","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://deploy-robo.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/6dfc92f7424bb0bf42d6c2a92684adaf6b5189a9.png","url":"https://www.ycombinator.com/companies/deploy","addedOn":"2026-09-11"},
-    {"id":35258,"name":"Mirrors","slug":"mirrors","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Catch and fix AI agent regressions before they reach production","industry":"B2B","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://www.runmirrors.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/e98a564b21ba044528e16126406d35b7464044b7.png","url":"https://www.ycombinator.com/companies/mirrors","addedOn":"2026-09-11"}
+    {"id":36411,"name":"Vyra","slug":"vyra","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Autonomous video editing for non-editors. Instead of making users…","industry":"Consumer","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://usevyra.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/7ad073b0df3558383dd73b1125d5e326d63c3e12.png","url":"https://www.ycombinator.com/companies/vyra","addedOn":"2026-09-12"}
   ]
 }
