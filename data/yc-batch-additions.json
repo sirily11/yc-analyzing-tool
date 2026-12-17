@@ -3,9 +3,10 @@
   "source": "https://yc-oss.github.io/api/changes/",
   "windowDays": 90,
   "maxEntries": 400,
-  "firstDate": "2026-09-17",
-  "lastDate": "2026-12-14",
+  "firstDate": "2026-09-18",
+  "lastDate": "2026-12-16",
   "days": [
+    {"date":"2026-12-16","added":0,"removed":0,"updated":45,"total":6416},
     {"date":"2026-12-14","added":1,"removed":0,"updated":28,"total":6417},
     {"date":"2026-12-13","added":0,"removed":0,"updated":17,"total":6416},
     {"date":"2026-12-12","added":1,"removed":0,"updated":52,"total":6416},
@@ -89,8 +90,7 @@
     {"date":"2026-09-21","added":0,"removed":0,"updated":45,"total":6241},
     {"date":"2026-09-20","added":4,"removed":0,"updated":14,"total":6241},
     {"date":"2026-09-19","added":5,"removed":0,"updated":43,"total":6237},
-    {"date":"2026-09-18","added":7,"removed":0,"updated":46,"total":6232},
-    {"date":"2026-09-17","added":4,"removed":0,"updated":49,"total":6225}
+    {"date":"2026-09-18","added":7,"removed":0,"updated":46,"total":6232}
   ],
   "companies": [
     {"id":39414,"name":"Sculpta","slug":"sculpta","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Ground truth biological training data","industry":"Healthcare","location":"San Francisco, CA, USA","teamSize":4,"status":"Active","website":"https://sculpta.bio/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/60fd68e59e6824780c7fccd68692864885bbb8e4.png","url":"https://www.ycombinator.com/companies/sculpta","addedOn":"2026-12-14"},
@@ -313,10 +313,6 @@
     {"id":35396,"name":"Oasive","slug":"oasive","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Automating research, valuation, and reporting for the bond market","industry":"Fintech","location":"San Francisco, CA, USA","teamSize":1,"status":"Active","website":"https://www.oasive.ai","logo":"https://bookface-images.s3.amazonaws.com/small_logos/bc57ec29fb0414ace78c3d3c1e5d7acfef9c0c5c.png","url":"https://www.ycombinator.com/companies/oasive","addedOn":"2026-09-18"},
     {"id":35263,"name":"River","slug":"rivereditor","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"The AI desktop.","industry":"B2B","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://meetriver.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/47198fc0e393650eaf6b3a2b120ff40b912a2645.png","url":"https://www.ycombinator.com/companies/rivereditor","addedOn":"2026-09-18"},
     {"id":37995,"name":"Sintropix","slug":"sintropix","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Autonomous accounting platform for global companies","industry":"B2B","location":"Santiago, Santiago Metropolitan Region, Chile","teamSize":2,"status":"Active","website":"https://sintropix.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/8e0565abd52682e4249720fb4eb646f17fbbdd65.png","url":"https://www.ycombinator.com/companies/sintropix","addedOn":"2026-09-18"},
-    {"id":35523,"name":"twentyfour26","slug":"twentyfour26","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"On Demand CNC Prototyping","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://twentyfour26.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/ceb91f5325b460f109e85bc25abd1618a24863cb.png","url":"https://www.ycombinator.com/companies/twentyfour26","addedOn":"2026-09-18"},
-    {"id":31725,"name":"Hickory & Company","slug":"hickory-and-company","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Hickory offers agentic compliance and BSA for banks and fintechs","industry":"B2B","location":"Salt Lake City, UT, USA","teamSize":3,"status":"Active","website":"https://hickory.co","logo":"https://bookface-images.s3.amazonaws.com/small_logos/99defc038609729a80c544eca98af6bec719647d.png","url":"https://www.ycombinator.com/companies/hickory-and-company","addedOn":"2026-09-17"},
-    {"id":37601,"name":"Lark","slug":"lark-2","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Lark - Specialized agents for wholesale distributors","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://trylark.ai","logo":"https://bookface-images.s3.amazonaws.com/small_logos/1fa063810ecce7347eb451a813a33fc49dd7242c.png","url":"https://www.ycombinator.com/companies/lark-2","addedOn":"2026-09-17"},
-    {"id":36906,"name":"Memorable","slug":"memorable","batch":"Summer 2027","batchKey":"summer-2027","oneLiner":"Self-evolving workflows for AI agents","industry":"B2B","location":"San Francisco, CA, USA; Remote","teamSize":2,"status":"Active","website":"https://www.memorable.sh/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/044e23bebf5afa8daf2de443d127002bbc57895a.png","url":"https://www.ycombinator.com/companies/memorable","addedOn":"2026-09-17"},
-    {"id":36741,"name":"Perit.AI","slug":"peritai","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Expert-led data and RL platform for AI labs","industry":"B2B","location":"San Francisco, CA, USA","teamSize":47,"status":"Active","website":"https://www.perit.ai/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/a35e9e2f6026717a2640d1e01b9215eaff2d4310.png","url":"https://www.ycombinator.com/companies/peritai","addedOn":"2026-09-17"}
+    {"id":35523,"name":"twentyfour26","slug":"twentyfour26","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"On Demand CNC Prototyping","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://twentyfour26.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/ceb91f5325b460f109e85bc25abd1618a24863cb.png","url":"https://www.ycombinator.com/companies/twentyfour26","addedOn":"2026-09-18"}
   ]
 }
