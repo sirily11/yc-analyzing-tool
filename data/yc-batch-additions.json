@@ -3,9 +3,10 @@
   "source": "https://yc-oss.github.io/api/changes/",
   "windowDays": 90,
   "maxEntries": 400,
-  "firstDate": "2026-09-20",
-  "lastDate": "2026-12-18",
+  "firstDate": "2026-09-21",
+  "lastDate": "2026-12-19",
   "days": [
+    {"date":"2026-12-19","added":1,"removed":0,"updated":40,"total":6422},
     {"date":"2026-12-18","added":4,"removed":0,"updated":53,"total":6421},
     {"date":"2026-12-17","added":1,"removed":0,"updated":36,"total":6417},
     {"date":"2026-12-16","added":0,"removed":0,"updated":45,"total":6416},
@@ -89,10 +90,10 @@
     {"date":"2026-09-24","added":4,"removed":3,"updated":42,"total":6248},
     {"date":"2026-09-23","added":2,"removed":0,"updated":42,"total":6247},
     {"date":"2026-09-22","added":4,"removed":0,"updated":45,"total":6245},
-    {"date":"2026-09-21","added":0,"removed":0,"updated":45,"total":6241},
-    {"date":"2026-09-20","added":4,"removed":0,"updated":14,"total":6241}
+    {"date":"2026-09-21","added":0,"removed":0,"updated":45,"total":6241}
   ],
   "companies": [
+    {"id":42982,"name":"Brookset","slug":"brookset","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Infrastructure for Business Hedging on Regulated Exchanges","industry":"Fintech","location":"Philadelphia, PA, USA","teamSize":1,"status":"Active","website":"https://brookset.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/aa9ebda35dc22eb2ae5ff88653a13adbc954a92d.png","url":"https://www.ycombinator.com/companies/brookset","addedOn":"2026-12-19"},
     {"id":30263,"name":"Bindwell","slug":"bindwell","batch":"Winter 2025","batchKey":"winter-2025","oneLiner":"Solving molecular discovery","industry":"Healthcare","location":"San Francisco, CA, USA","teamSize":24,"status":"Active","website":"https://www.bindwell.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/27909408e945386b5dab99b0a68f5cede01bee40.png","url":"https://www.ycombinator.com/companies/bindwell","addedOn":"2026-12-18"},
     {"id":44958,"name":"Pancake","slug":"pancake","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"The GTM data warehouse for agents","industry":"B2B","location":"San Francisco, CA, USA","teamSize":3,"status":"Active","website":"https://pancake.ai","logo":"https://bookface-images.s3.amazonaws.com/small_logos/ae50da6999b791958477be7fd6dfeab169d666da.png","url":"https://www.ycombinator.com/companies/pancake","addedOn":"2026-12-18"},
     {"id":42653,"name":"Phase Robotics","slug":"phase-robotics","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Small precision actuators for robot hands","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://phaserobotics.cc","logo":"https://bookface-images.s3.amazonaws.com/small_logos/9ef63bc12b91cba0bdf57f9cacf0d4f1bff584b2.png","url":"https://www.ycombinator.com/companies/phase-robotics","addedOn":"2026-12-18"},
@@ -303,9 +304,6 @@
     {"id":35262,"name":"Bryel","slug":"bryel","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Devin for AI Research Engineering","industry":"B2B","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://www.bryel.ai/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/1d6a77d9b2b1e807ae20d6e37b65cac4cbdcc89c.png","url":"https://www.ycombinator.com/companies/bryel","addedOn":"2026-09-22"},
     {"id":37274,"name":"Decent","slug":"decent-com","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Continuous optimization for employer health plans.","industry":"Fintech","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://decent.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/786d073f3a76012e5179c5021d6a0d82644d8d1f.png","url":"https://www.ycombinator.com/companies/decent-com","addedOn":"2026-09-22"},
     {"id":33672,"name":"Grep AI","slug":"grep-ai","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"AI agents that automate high-stakes knowledge work you can't afford…","industry":"B2B","location":"San Francisco, CA, USA","teamSize":6,"status":"Active","website":"https://grep.ai","logo":"https://bookface-images.s3.amazonaws.com/small_logos/2d86a599f458e2be0f1c7c75f915dda507376482.png","url":"https://www.ycombinator.com/companies/grep-ai","addedOn":"2026-09-22"},
-    {"id":35266,"name":"TrueMile","slug":"truemile","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"AI agents that run trucking operations.","industry":"B2B","location":"San Francisco, CA, USA","teamSize":3,"status":"Active","website":"https://TrueMile.AI/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/94408cc02a79b94fd281d47aabc0056465683df6.png","url":"https://www.ycombinator.com/companies/truemile","addedOn":"2026-09-22"},
-    {"id":37435,"name":"GrayPass","slug":"graypass","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Verify that the expected person is in control before key actions.","industry":"B2B","location":"Toronto, ON, Canada","teamSize":2,"status":"Active","website":"https://www.graypass.org","logo":"https://bookface-images.s3.amazonaws.com/small_logos/824e97773961053f47e92f9a1a6fd805d2328d0b.png","url":"https://www.ycombinator.com/companies/graypass","addedOn":"2026-09-20"},
-    {"id":36345,"name":"Shire Intelligence","slug":"shire-intelligence","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Shire uses CCTV to run restaurants in real time.","industry":"Consumer","location":"Myrtle Beach, SC, USA","teamSize":4,"status":"Active","website":"https://shireintelligence.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/ddb902daa9bf41440f3e332ac02be9ee50de271c.png","url":"https://www.ycombinator.com/companies/shire-intelligence","addedOn":"2026-09-20"},
-    {"id":34904,"name":"Viraj Aero","slug":"viraj-aero","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Next generation engines for aircraft and data centers","industry":"Industrials","location":"Toulouse, Occitanie, France","teamSize":null,"status":"Active","website":"https://www.viraj-aero.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/d151d30449f8a414c0594312df47a98193fd069b.png","url":"https://www.ycombinator.com/companies/viraj-aero","addedOn":"2026-09-20"}
+    {"id":35266,"name":"TrueMile","slug":"truemile","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"AI agents that run trucking operations.","industry":"B2B","location":"San Francisco, CA, USA","teamSize":3,"status":"Active","website":"https://TrueMile.AI/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/94408cc02a79b94fd281d47aabc0056465683df6.png","url":"https://www.ycombinator.com/companies/truemile","addedOn":"2026-09-22"}
   ]
 }
