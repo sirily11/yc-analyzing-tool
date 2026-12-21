@@ -3,9 +3,10 @@
   "source": "https://yc-oss.github.io/api/changes/",
   "windowDays": 90,
   "maxEntries": 400,
-  "firstDate": "2026-09-21",
-  "lastDate": "2026-12-19",
+  "firstDate": "2026-09-22",
+  "lastDate": "2026-12-20",
   "days": [
+    {"date":"2026-12-20","added":1,"removed":0,"updated":23,"total":6423},
     {"date":"2026-12-19","added":1,"removed":0,"updated":40,"total":6422},
     {"date":"2026-12-18","added":4,"removed":0,"updated":53,"total":6421},
     {"date":"2026-12-17","added":1,"removed":0,"updated":36,"total":6417},
@@ -89,10 +90,10 @@
     {"date":"2026-09-25","added":1,"removed":1,"updated":50,"total":6248},
     {"date":"2026-09-24","added":4,"removed":3,"updated":42,"total":6248},
     {"date":"2026-09-23","added":2,"removed":0,"updated":42,"total":6247},
-    {"date":"2026-09-22","added":4,"removed":0,"updated":45,"total":6245},
-    {"date":"2026-09-21","added":0,"removed":0,"updated":45,"total":6241}
+    {"date":"2026-09-22","added":4,"removed":0,"updated":45,"total":6245}
   ],
   "companies": [
+    {"id":31384,"name":"microsandbox","slug":"microsandbox","batch":"Spring 2027","batchKey":"spring-2027","oneLiner":"a computer for AI agents, wherever you need it.","industry":"B2B","location":"Remote","teamSize":3,"status":"Active","website":"https://microsandbox.dev","logo":"https://bookface-images.s3.amazonaws.com/small_logos/69b72505a52869639763c1ddb9d220f7d77bd84f.png","url":"https://www.ycombinator.com/companies/microsandbox","addedOn":"2026-12-20"},
     {"id":42982,"name":"Brookset","slug":"brookset","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Infrastructure for Business Hedging on Regulated Exchanges","industry":"Fintech","location":"Philadelphia, PA, USA","teamSize":1,"status":"Active","website":"https://brookset.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/aa9ebda35dc22eb2ae5ff88653a13adbc954a92d.png","url":"https://www.ycombinator.com/companies/brookset","addedOn":"2026-12-19"},
     {"id":30263,"name":"Bindwell","slug":"bindwell","batch":"Winter 2025","batchKey":"winter-2025","oneLiner":"Solving molecular discovery","industry":"Healthcare","location":"San Francisco, CA, USA","teamSize":24,"status":"Active","website":"https://www.bindwell.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/27909408e945386b5dab99b0a68f5cede01bee40.png","url":"https://www.ycombinator.com/companies/bindwell","addedOn":"2026-12-18"},
     {"id":44958,"name":"Pancake","slug":"pancake","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"The GTM data warehouse for agents","industry":"B2B","location":"San Francisco, CA, USA","teamSize":3,"status":"Active","website":"https://pancake.ai","logo":"https://bookface-images.s3.amazonaws.com/small_logos/ae50da6999b791958477be7fd6dfeab169d666da.png","url":"https://www.ycombinator.com/companies/pancake","addedOn":"2026-12-18"},
