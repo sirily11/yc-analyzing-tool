@@ -3,9 +3,10 @@
   "source": "https://yc-oss.github.io/api/changes/",
   "windowDays": 90,
   "maxEntries": 400,
-  "firstDate": "2026-09-25",
-  "lastDate": "2026-12-23",
+  "firstDate": "2026-09-26",
+  "lastDate": "2026-12-24",
   "days": [
+    {"date":"2026-12-24","added":1,"removed":0,"updated":42,"total":6425},
     {"date":"2026-12-23","added":2,"removed":1,"updated":24,"total":6424},
     {"date":"2026-12-22","added":0,"removed":0,"updated":38,"total":6423},
     {"date":"2026-12-21","added":0,"removed":0,"updated":17,"total":6423},
@@ -89,10 +90,10 @@
     {"date":"2026-09-29","added":7,"removed":0,"updated":39,"total":6260},
     {"date":"2026-09-28","added":0,"removed":0,"updated":19,"total":6253},
     {"date":"2026-09-27","added":0,"removed":0,"updated":19,"total":6253},
-    {"date":"2026-09-26","added":5,"removed":0,"updated":29,"total":6253},
-    {"date":"2026-09-25","added":1,"removed":1,"updated":50,"total":6248}
+    {"date":"2026-09-26","added":5,"removed":0,"updated":29,"total":6253}
   ],
   "companies": [
+    {"id":41097,"name":"Mayter","slug":"mayter","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Robot-powered mechanic shops","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://Mayter.AI","logo":"https://bookface-images.s3.amazonaws.com/small_logos/45d730e4a8d2bd6b2b44c24d463bc27a332ad5bc.png","url":"https://www.ycombinator.com/companies/mayter","addedOn":"2026-12-24"},
     {"id":44661,"name":"Satorus Group","slug":"satorus-group","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"AI-powered intelligence investigations for risk and security","industry":"B2B","location":"London, England, United Kingdom","teamSize":5,"status":"Active","website":"https://www.satorusgroup.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/bfa497f6d54c042cdb2d0f2ee07b3acc9dc80749.png","url":"https://www.ycombinator.com/companies/satorus-group","addedOn":"2026-12-23"},
     {"id":45685,"name":"SESA","slug":"sesa","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"AI requirements management for construction","industry":"Real Estate and Construction","location":"San Francisco, CA, USA","teamSize":4,"status":"Active","website":"https://www.usesesa.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/6f163f215f13e2563c7980e456044decdfb58e75.png","url":"https://www.ycombinator.com/companies/sesa","addedOn":"2026-12-23"},
     {"id":31384,"name":"microsandbox","slug":"microsandbox","batch":"Spring 2027","batchKey":"spring-2027","oneLiner":"a computer for AI agents, wherever you need it.","industry":"B2B","location":"Remote","teamSize":3,"status":"Active","website":"https://microsandbox.dev","logo":"https://bookface-images.s3.amazonaws.com/small_logos/69b72505a52869639763c1ddb9d220f7d77bd84f.png","url":"https://www.ycombinator.com/companies/microsandbox","addedOn":"2026-12-20"},
@@ -296,7 +297,6 @@
     {"id":32160,"name":"MusicArena","slug":"musicarena","batch":"Summer 2026","batchKey":"summer-2026","oneLiner":"The crowdsourced benchmark for AI-generated music and music production","industry":"B2B","location":"San Francisco, CA, USA","teamSize":null,"status":"Active","website":"https://musicarena.io/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/97ef82ddda796191842e9ee0fb976e3ccf939dca.png","url":"https://www.ycombinator.com/companies/musicarena","addedOn":"2026-09-26"},
     {"id":37864,"name":"OpenHack","slug":"openhack","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Always-on AI security engineer","industry":"B2B","location":"San Francisco, CA, USA","teamSize":1,"status":"Active","website":"https://openhack.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/3665e2fbd95736778f3748429060face49d74d6d.png","url":"https://www.ycombinator.com/companies/openhack","addedOn":"2026-09-26"},
     {"id":36577,"name":"OpEra","slug":"opera","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Automated operations research (OR) lab","industry":"B2B","location":"New York City, NY, USA","teamSize":2,"status":"Active","website":"https://operatechnologies.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/8ab2731276f4a748d3087f83aa4d1ed311a0690b.png","url":"https://www.ycombinator.com/companies/opera","addedOn":"2026-09-26"},
-    {"id":37236,"name":"Spine","slug":"spine","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"We run benefits, payroll & compliance for startups, for free","industry":"B2B","location":"San Francisco, CA, USA","teamSize":0,"status":"Active","website":"https://www.joinspine.ai/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/e227fdb2c6620d1b088142bc179befd86c865fee.png","url":"https://www.ycombinator.com/companies/spine","addedOn":"2026-09-26"},
-    {"id":35127,"name":"Rhem Labs","slug":"rhem-labs","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Home care technology for aging parents and their families","industry":"Healthcare","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://rhem.ai","logo":"https://bookface-images.s3.amazonaws.com/small_logos/36cbf39bb5d034d7765e7ee595b7fac4dc2358e5.png","url":"https://www.ycombinator.com/companies/rhem-labs","addedOn":"2026-09-25"}
+    {"id":37236,"name":"Spine","slug":"spine","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"We run benefits, payroll & compliance for startups, for free","industry":"B2B","location":"San Francisco, CA, USA","teamSize":0,"status":"Active","website":"https://www.joinspine.ai/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/e227fdb2c6620d1b088142bc179befd86c865fee.png","url":"https://www.ycombinator.com/companies/spine","addedOn":"2026-09-26"}
   ]
 }
