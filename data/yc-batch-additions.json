@@ -3,9 +3,10 @@
   "source": "https://yc-oss.github.io/api/changes/",
   "windowDays": 90,
   "maxEntries": 400,
-  "firstDate": "2026-09-26",
-  "lastDate": "2026-12-24",
+  "firstDate": "2026-09-27",
+  "lastDate": "2026-12-25",
   "days": [
+    {"date":"2026-12-25","added":0,"removed":0,"updated":20,"total":6425},
     {"date":"2026-12-24","added":1,"removed":0,"updated":42,"total":6425},
     {"date":"2026-12-23","added":2,"removed":1,"updated":24,"total":6424},
     {"date":"2026-12-22","added":0,"removed":0,"updated":38,"total":6423},
@@ -89,8 +90,7 @@
     {"date":"2026-09-30","added":5,"removed":0,"updated":39,"total":6265},
     {"date":"2026-09-29","added":7,"removed":0,"updated":39,"total":6260},
     {"date":"2026-09-28","added":0,"removed":0,"updated":19,"total":6253},
-    {"date":"2026-09-27","added":0,"removed":0,"updated":19,"total":6253},
-    {"date":"2026-09-26","added":5,"removed":0,"updated":29,"total":6253}
+    {"date":"2026-09-27","added":0,"removed":0,"updated":19,"total":6253}
   ],
   "companies": [
     {"id":41097,"name":"Mayter","slug":"mayter","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Robot-powered mechanic shops","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://Mayter.AI","logo":"https://bookface-images.s3.amazonaws.com/small_logos/45d730e4a8d2bd6b2b44c24d463bc27a332ad5bc.png","url":"https://www.ycombinator.com/companies/mayter","addedOn":"2026-12-24"},
@@ -292,11 +292,6 @@
     {"id":37533,"name":"HABU","slug":"habu","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Like Crosby, but for real estate development","industry":"Real Estate and Construction","location":"Phoenix, AZ, USA","teamSize":2,"status":"Active","website":"https://buildhabu.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/afbe75a6c02bccd51c23fca509a7ba3de70f6920.png","url":"https://www.ycombinator.com/companies/habu","addedOn":"2026-09-29"},
     {"id":30524,"name":"Lapel","slug":"lapel","batch":"Spring 2025","batchKey":"spring-2025","oneLiner":"Bringing hospitality to the internet.","industry":"B2B","location":"San Francisco, CA, USA","teamSize":15,"status":"Active","website":"https://lapel.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/04005a670343f150cdba9b89bda0fd9016b6dfc6.png","url":"https://www.ycombinator.com/companies/lapel","addedOn":"2026-09-29"},
     {"id":33674,"name":"UFO.ai","slug":"ufoai","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Next-generation agent operating system","industry":"B2B","location":"San Francisco, CA, USA; Remote","teamSize":2,"status":"Active","website":"https://ufo.ai","logo":"https://bookface-images.s3.amazonaws.com/small_logos/5f7933f1917a47bf844572cf253da02eeececc9f.png","url":"https://www.ycombinator.com/companies/ufoai","addedOn":"2026-09-29"},
-    {"id":36180,"name":"Vexo","slug":"vexo","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"An AI bracelet that remembers your day and acts before you ask.","industry":"Consumer","location":"San Francisco, CA, USA","teamSize":3,"status":"Active","website":"https://www.vexoai.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/f84f5f591774f936621b20e46974eb630302aa68.png","url":"https://www.ycombinator.com/companies/vexo","addedOn":"2026-09-29"},
-    {"id":34431,"name":"Hue","slug":"hue","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Test agents in realistic worlds built from production usage","industry":"B2B","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://hue.run/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/1c5e6f96d14890d7f03f32c22ceed76e4fc923f2.png","url":"https://www.ycombinator.com/companies/hue","addedOn":"2026-09-26"},
-    {"id":32160,"name":"MusicArena","slug":"musicarena","batch":"Summer 2026","batchKey":"summer-2026","oneLiner":"The crowdsourced benchmark for AI-generated music and music production","industry":"B2B","location":"San Francisco, CA, USA","teamSize":null,"status":"Active","website":"https://musicarena.io/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/97ef82ddda796191842e9ee0fb976e3ccf939dca.png","url":"https://www.ycombinator.com/companies/musicarena","addedOn":"2026-09-26"},
-    {"id":37864,"name":"OpenHack","slug":"openhack","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Always-on AI security engineer","industry":"B2B","location":"San Francisco, CA, USA","teamSize":1,"status":"Active","website":"https://openhack.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/3665e2fbd95736778f3748429060face49d74d6d.png","url":"https://www.ycombinator.com/companies/openhack","addedOn":"2026-09-26"},
-    {"id":36577,"name":"OpEra","slug":"opera","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"Automated operations research (OR) lab","industry":"B2B","location":"New York City, NY, USA","teamSize":2,"status":"Active","website":"https://operatechnologies.com","logo":"https://bookface-images.s3.amazonaws.com/small_logos/8ab2731276f4a748d3087f83aa4d1ed311a0690b.png","url":"https://www.ycombinator.com/companies/opera","addedOn":"2026-09-26"},
-    {"id":37236,"name":"Spine","slug":"spine","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"We run benefits, payroll & compliance for startups, for free","industry":"B2B","location":"San Francisco, CA, USA","teamSize":0,"status":"Active","website":"https://www.joinspine.ai/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/e227fdb2c6620d1b088142bc179befd86c865fee.png","url":"https://www.ycombinator.com/companies/spine","addedOn":"2026-09-26"}
+    {"id":36180,"name":"Vexo","slug":"vexo","batch":"Fall 2026","batchKey":"fall-2026","oneLiner":"An AI bracelet that remembers your day and acts before you ask.","industry":"Consumer","location":"San Francisco, CA, USA","teamSize":3,"status":"Active","website":"https://www.vexoai.com/","logo":"https://bookface-images.s3.amazonaws.com/small_logos/f84f5f591774f936621b20e46974eb630302aa68.png","url":"https://www.ycombinator.com/companies/vexo","addedOn":"2026-09-29"}
   ]
 }
