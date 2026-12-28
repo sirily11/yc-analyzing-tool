@@ -3,9 +3,11 @@
   "source": "https://yc-oss.github.io/api/changes/",
   "windowDays": 90,
   "maxEntries": 400,
-  "firstDate": "2026-09-27",
-  "lastDate": "2026-12-25",
+  "firstDate": "2026-09-29",
+  "lastDate": "2026-12-27",
   "days": [
+    {"date":"2026-12-27","added":0,"removed":0,"updated":11,"total":6425},
+    {"date":"2026-12-26","added":0,"removed":0,"updated":8,"total":6425},
     {"date":"2026-12-25","added":0,"removed":0,"updated":20,"total":6425},
     {"date":"2026-12-24","added":1,"removed":0,"updated":42,"total":6425},
     {"date":"2026-12-23","added":2,"removed":1,"updated":24,"total":6424},
@@ -88,9 +90,7 @@
     {"date":"2026-10-02","added":0,"removed":1,"updated":40,"total":6267},
     {"date":"2026-10-01","added":4,"removed":1,"updated":54,"total":6268},
     {"date":"2026-09-30","added":5,"removed":0,"updated":39,"total":6265},
-    {"date":"2026-09-29","added":7,"removed":0,"updated":39,"total":6260},
-    {"date":"2026-09-28","added":0,"removed":0,"updated":19,"total":6253},
-    {"date":"2026-09-27","added":0,"removed":0,"updated":19,"total":6253}
+    {"date":"2026-09-29","added":7,"removed":0,"updated":39,"total":6260}
   ],
   "companies": [
     {"id":41097,"name":"Mayter","slug":"mayter","batch":"Winter 2027","batchKey":"winter-2027","oneLiner":"Robot-powered mechanic shops","industry":"Industrials","location":"San Francisco, CA, USA","teamSize":2,"status":"Active","website":"https://Mayter.AI","logo":"https://bookface-images.s3.amazonaws.com/small_logos/45d730e4a8d2bd6b2b44c24d463bc27a332ad5bc.png","url":"https://www.ycombinator.com/companies/mayter","addedOn":"2026-12-24"},
